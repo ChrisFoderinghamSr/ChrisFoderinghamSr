@@ -23,6 +23,7 @@ I’m looking for a **remote software development or application support opportu
 | --- | --- | --- |
 | [Odin Digital Academy](https://github.com/ChrisFoderinghamSr/odin-digital-academy-1) | A learning management system using Next.js, TypeScript, Prisma, and PostgreSQL, with authentication and student workflows. | Independent project; in development |
 | [Go Path](https://github.com/ChrisFoderinghamSr/Go-Path-Learning) | A learning platform built around a Go backend, lessons, and code practice. | Independent project |
+| [JS Study Guide](https://js-study-guide.chrisfoderingham.com) | A JavaScript learning resource for studying programming concepts and practicing JavaScript development. | Independent project |
 | [Viña Raíces Winery](https://github.com/ChrisFoderinghamSr/Vina-Raices-Winery) | A responsive website concept with interactive wine profiles and keyboard-friendly navigation. | Front-end concept |
 | [Developer portfolio](https://www.chrisfoderingham.com/) | A React and TypeScript portfolio presenting my projects, technical background, and learning direction. | Personal project |
 
@@ -44,6 +45,6 @@ I currently hold five developer certifications from the **Coalition of Informati
 
 ## Let’s connect
 
-[Portfolio](https://www.chrisfoderingham.com/) · [LinkedIn](https://www.linkedin.com/in/chris-foderingham-sr/) · [Email](mailto:christian.x.foderingham@gmail.com)
+[Portfolio](https://www.chrisfoderingham.com/) · [LinkedIn](https://www.linkedin.com/in/chris-foderingham-sr/) · [GitHub](https://github.com/ChrisFoderinghamSr) · [JS Study Guide](https://js-study-guide.chrisfoderingham.com) · [Email](mailto:christian.x.foderingham@gmail.com)
 
 Based in Kansas, United States. Open to remote opportunities and freelance web projects.
